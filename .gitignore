@@ -1,0 +1,11 @@
+# Mengabaikan folder environment dan cache Python
+venv/
+__pycache__/
+*.pyc
+
+# MENGABAIKAN DATASET AGAR TIDAK NAIK KE GITHUB
+data/
+
+# Mengabaikan file sistem Jupyter dan OS
+.ipynb_checkpoints/
+.DS_Store
