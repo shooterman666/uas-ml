@@ -9,3 +9,5 @@ data/
 # Mengabaikan file sistem Jupyter dan OS
 .ipynb_checkpoints/
 .DS_Store
+*.zip
+data/raw/

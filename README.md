@@ -182,3 +182,7 @@ This provides transparency into the model's decision-making process and helps va
 ## License
 
 This project is developed for academic purposes as part of a Machine Learning Capstone Project.
+
+##deployment link
+
+https://uas-mlgit-dwkw3fgtvnahrcovb2ekxz.streamlit.app/
